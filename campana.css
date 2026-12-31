@@ -1,0 +1,39 @@
+
+:root {--rail:min(90vw,1260px);--paper:#fff;--line:#d9e1de}
+html {scroll-behavior:smooth}
+body {background:var(--background);font-family:Avenir,Poppins,sans-serif}
+body>.hero,body>nav,main,body>footer {padding-inline:max(5vw,calc((100% - 1260px)/2))}
+body>.hero{padding-block:42px 25px}
+main{max-width:none}
+.hero h1{font-size:clamp(40px,6vw,76px);margin:.45em 0 .13em;max-width:1080px}
+.hero p{max-width:850px}
+.hero .agency{width:190px}
+.concept{font-size:clamp(21px,3vw,34px);color:var(--accent);line-height:1.2}
+body>nav{box-shadow:0 4px 15px #14343112;padding-block:12px}
+.navigation-intro p,.navigation-links,.meta,.status,.document-links,.asset-note{font-family:Poppins,Avenir,sans-serif}
+.navigation-links a,.document-links a{font-weight:600}
+.document-links{display:flex;flex-wrap:wrap;gap:10px 20px;padding:12px 0}
+.notice{background:#eef4f1;border-color:var(--accent)}
+section{padding-top:35px}
+section>h2{margin:0 0 20px;color:var(--ink)}
+.grid{column-gap:24px;row-gap:24px}
+.card{padding:23px;border:1px solid var(--line);border-radius:12px}
+.card h3{margin:.65em 0 .4em}
+.card .status{margin:.25em 0 1em;color:#31514b;font-size:.78em}
+.card .meta{font-size:.74em;margin:0;color:#48534f}
+.card .copy{font-size:.98em;margin-top:5px}
+.card h4{margin:.5em 0}
+.card .placeholder{min-height:0;display:block;margin:12px 0 0;background:#f1f4f2;border-radius:7px;padding:8px 12px;font-size:.85em}
+.card details{font-size:.85em}
+.portal-media p{font-size:.85em;margin:.8em 0 .4em}
+.portal-slides{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(140px,100%),1fr));gap:10px}
+.portal-slides figure{min-width:0;margin:0;background:#eef4f1;border-radius:7px;overflow:hidden;padding-bottom:9px}
+.portal-slides img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:contain;background:#dce9e4}
+.portal-slides figcaption,.portal-slides figure a{font-size:.78em;display:block;padding:4px 8px}
+.portal-slides .pending-frame{display:grid;align-items:center;min-height:78px;padding:6px}
+.asset-note{font-size:.74em!important;color:#48534f}
+.cover-return{font-size:.85em}
+#guiones .grid{grid-template-columns:1fr}
+#guiones .copy{font-size:.94em}
+#guiones .card{max-width:1040px}
+@media(max-width:760px){.hero h1{margin-top:.32em}.grid{grid-template-columns:1fr}.card{padding:17px}body>nav{padding-block:7px}section{padding-top:26px}}
