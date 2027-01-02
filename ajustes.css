@@ -1,5 +1,5 @@
 
-#guiones .card{max-width:none}.guion-ref{display:grid;grid-template-columns:132px 1fr;gap:24px;align-items:center;margin:12px 0 22px}.guion-ref img{display:block;width:132px;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:10px}.guion-ref h3{margin:0}.guion-ref p{margin:8px 0 0}@media(max-width:600px){.guion-ref{grid-template-columns:96px 1fr;gap:16px}.guion-ref img{width:96px}}
+
 .etapa{background:var(--accent);color:#fff;border-radius:14px;padding:20px 24px;margin:44px 0 20px;scroll-margin-top:120px}.etapa h2{color:#fff;margin:0;font-size:30px}.etapa p{color:#fff;margin:6px 0 0}
 .historia{grid-column:1/-1;margin:26px 0 0;padding-top:24px;border-top:2px solid var(--accent)}.historia:first-child{border:0;padding-top:0;margin-top:0}.historia h3{font-size:27px;margin:0}.historia p{margin:6px 0 0;max-width:78ch}
 .ctatag{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}.ctatag span{font-size:15px;font-weight:600}.directo{border-left:3px solid var(--accent);padding-left:14px;font-weight:600}.directo span{display:block;font-size:13px;font-weight:400;color:#4e625e}
